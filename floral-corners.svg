@@ -1,0 +1,42 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 700">
+<defs>
+  <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="1" stop-color="#deddd3"/>
+  </linearGradient>
+  <filter id="soft">
+    <feGaussianBlur stdDeviation="2"/>
+  </filter>
+  <g id="rose" fill="url(#petal)" stroke="#ffffff" stroke-width="2">
+    <ellipse cx="0" cy="-18" rx="13" ry="23"/>
+    <ellipse cx="0" cy="-18" rx="13" ry="23" transform="rotate(45)"/>
+    <ellipse cx="0" cy="-18" rx="13" ry="23" transform="rotate(90)"/>
+    <ellipse cx="0" cy="-18" rx="13" ry="23" transform="rotate(135)"/>
+    <ellipse cx="0" cy="-18" rx="13" ry="23" transform="rotate(180)"/>
+    <ellipse cx="0" cy="-18" rx="13" ry="23" transform="rotate(225)"/>
+    <ellipse cx="0" cy="-18" rx="13" ry="23" transform="rotate(270)"/>
+    <ellipse cx="0" cy="-18" rx="13" ry="23" transform="rotate(315)"/>
+    <circle r="10" fill="#f0eee5"/>
+    <path d="M0 -7 Q15 0 0 8 Q-12 0 0 -7" fill="#d7d5ca"/>
+  </g>
+</defs>
+
+<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">
+  <path d="M-10 180 Q60 150 75 70 Q120 5 215 -5"/>
+  <path d="M-5 80 Q40 100 65 145 M55 25 Q85 65 130 70 M105 5 Q130 35 170 35"/>
+  <path d="M510 180 Q440 150 425 70 Q380 5 285 -5"/>
+  <path d="M505 80 Q460 100 435 145 M445 25 Q415 65 370 70 M395 5 Q370 35 330 35"/>
+  <path d="M-10 520 Q60 550 75 630 Q120 695 215 705"/>
+  <path d="M-5 620 Q40 600 65 555 M55 675 Q85 635 130 630 M105 695 Q130 665 170 665"/>
+  <path d="M510 520 Q440 550 425 630 Q380 695 285 705"/>
+  <path d="M505 620 Q460 600 435 555 M445 675 Q415 635 370 630 M395 695 Q370 665 330 665"/>
+</g>
+
+<g>
+  <use href="#rose" transform="translate(70 75) scale(1.45)"/>
+  <use href="#rose" transform="translate(430 75) scale(1.35)"/>
+  <use href="#rose" transform="translate(70 625) scale(1.35)"/>
+  <use href="#rose" transform="translate(430 625) scale(1.45)"/>
+</g>
+</svg>
